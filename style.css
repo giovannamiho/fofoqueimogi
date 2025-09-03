@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 50;
+}
+
+body {
+    background-color: #FFF3C7;
+}
+
+.cabeçalho {
+    height: 50px;
+    background-color: #F4426C;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+.cabeçalho a {
+    color: #00D0B5;
+    text-decoration: none;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.imagem {
+    height: 350px;
+    width: 350px;
+}
+
+.rodape {
+    background-color: #F4426C;
+    height: 50
+    px;
+    font-size: x-large;
+}
